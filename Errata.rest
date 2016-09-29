@@ -1,2 +1,22 @@
 正誤表
 ======
+
+.. list-table:: 一覧
+   :header-rows: 1
+
+   * - 位置
+     - 概要
+     - 誤
+     - 正
+   * - PP.113-114 コード中
+     - 変数名が本文では ``Larger``, コードでは ``Bigger`` と食い違っている
+     - Bigger
+     - Larger
+   * - P.114 コード中
+     - 変数名が本文では ``SortedLarger``, コードでは ``BiggerSorted`` と食い違っている
+     - BiggerSorted
+     - SortedLarger
+   * - P.114 コード中
+     - 変数名が本文では ``SortedSmaller``, コードでは ``SmallerSorted`` と食い違っている
+     - SmallerSorted
+     - SortedSmaller
