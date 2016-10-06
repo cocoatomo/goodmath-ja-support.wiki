@@ -20,3 +20,19 @@
      - 変数名が本文では ``SortedSmaller``, コードでは ``SmallerSorted`` と食い違っている
      - SmallerSorted
      - SortedSmaller
+   * - P.142 4行目
+     - 誤植
+     - 大事な特定
+     - 大事な特性
+   * - P.157 5行目
+     - 誤植
+     - できるしょうか
+     - できるでしょうか
+   * - P.198 リストの第1要素
+     - 誤植
+     - skipright
+     - scanright
+   * - P.44 1行目
+     - 誤植
+     - 女性の「理想的な」体系
+     - 女性の「理想的な」体型
